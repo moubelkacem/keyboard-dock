@@ -4,3 +4,5 @@ Working on someone else's keyboard and can't find the backslash, the pipe or the
 
 get the app on Microsoft Store:
 https://apps.microsoft.com/detail/9N0JHSLQ11Q3
+
+Youtube showcase: https://youtu.be/6AB3pjUdD3o
