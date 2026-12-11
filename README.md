@@ -1,4 +1,6 @@
 # Keyboard Dock
+Working on someone else's keyboard and can't find the backslash, the pipe or the @ sign? Keyboard Dock shows you exactly which keys type any symbol on the keyboard layout you are using right now, and can type it for you.
 
-A small Windows utility for programmers on unfamiliar keyboards. Press a shortcut anywhere, type what you need (`backslash`, `pipe`, `at`, `arrow`…) and Keyboard Dock shows the exact keys that type it on **this** computer's keyboard layout (for example `AltGr + 8` on French AZERTY), highlights them on an on-screen keyboard, and can type the symbol into your app with Enter. Offline, no account, no keystroke logging. Free for the community.
 
+get the app on Microsoft Store:
+https://apps.microsoft.com/detail/9N0JHSLQ11Q3
